@@ -3,11 +3,11 @@ const mailLabel = document.getElementById('email');
 
 mailLabel.addEventListener('input', () => {
     
-    if (email.validity.typeMismatch) {
-        email.setCustomValidity('Please enter a valid email address.');
+    if (mailLabel.validity.typeMismatch) {
+        mailLabel.setCustomValidity('Please enter a valid email address.');
     }
         else {
-            email.setCustomValidity('');
+            mailLabel.setCustomValidity("");
         }
 });
 
